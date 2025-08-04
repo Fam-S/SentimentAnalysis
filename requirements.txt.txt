@@ -1,0 +1,14 @@
+
+---
+
+## 📦 **requirements.txt** 
+
+```txt
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+nltk
+xgboost
+imbalanced-learn
